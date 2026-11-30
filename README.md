@@ -1,5 +1,11 @@
 # ProjectChurn_POO 🚀  
 
+## Campaign walkthrough
+
+![Campaign walkthrough](docs/assets/projectchurn-campanha-700.gif)
+
+A local model scores 900 synthetic customer records with capacity for 700 contacts. The premium offer selects 354 records after the risk cut. The standard campaign takes the top 700 from the same ranking. The planning reference of 501 premium contacts is separate from the scored batch result.
+
 ## Portfolio overview
 
 A reproducible end-to-end churn prediction case study that connects data contracts, training and evaluation, MLflow tracking, a FastAPI inference API, Docker, automated tests and a local Streamlit decision-support demo.
