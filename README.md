@@ -1,4 +1,10 @@
-# ProjectChurn_POO 🚀  
+# ProjectChurn_POO 🚀
+
+![Python](https://img.shields.io/badge/Python-3.12%2B-blue?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-Tracking-0194E2?logo=mlflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 ## Campaign walkthrough
 
@@ -27,19 +33,6 @@ flowchart LR
 ```
 
 **Start here:** review the verified benchmark, then run the tests or follow the local demo flow below.
-
-**Customer Churn Prediction API** built with **Python**, **FastAPI**, and **Scikit-Learn**, featuring a reproducible local data contract, an end-to-end inference pipeline, structured logging, MLflow tracking, and Docker configuration.
-
-![Python](https://img.shields.io/badge/Python-3.12.10-blue?logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-2.3.3-orange)
-![NumPy](https://img.shields.io/badge/numpy-2.3.4-lightblue)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-1.7.2-yellow)
-![XGBoost](https://img.shields.io/badge/XGBoost-3.4.1-blue)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.120.4-brightgreen)
-![Uvicorn](https://img.shields.io/badge/Uvicorn-0.38.0-purple)
-![MLflow](https://img.shields.io/badge/MLflow-3.5.1-lightgrey)
-![Docker](https://img.shields.io/badge/Containerized-Yes-blue)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 ---
 
